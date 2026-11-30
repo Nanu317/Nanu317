@@ -104,7 +104,7 @@
   <a href="mailto:fernandorbn28@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/fernando-rehder-batista-do-nascimento653155386">
+  <a href="www.linkedin.com/in/fernando-rehder-batista-do-nascimento-653155386">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://app.rocketseat.com.br/rocketid/fernando-rehder-batista-do-nascimento-03508">
